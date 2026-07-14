@@ -3,6 +3,7 @@ import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import About from './components/About'
 import Projects from './components/Projects'
+import WorkExperience from './components/WorkExperience'
 import Experience from './components/Experience'
 import Resume from './components/Resume'
 import Contact from './components/Contact'
@@ -38,6 +39,7 @@ function App() {
         <Hero />
         <About />
         <Projects />
+        <WorkExperience />
         <Experience />
         <Resume />
         <Contact />

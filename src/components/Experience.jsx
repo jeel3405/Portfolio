@@ -134,7 +134,7 @@ const Experience = () => {
   const [ref, inView] = useInView({ triggerOnce: true, threshold: 0.1 })
 
   return (
-    <section id="experience" className="py-24 relative">
+    <section id="education" className="py-24 relative">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <motion.div
@@ -152,7 +152,7 @@ const Experience = () => {
             My Journey
           </motion.div>
           <h2 className="text-4xl md:text-5xl font-bold mb-4">
-            Education & <span className="gradient-text">Experience</span>
+            <span className="gradient-text">Education</span>
           </h2>
           <div className="w-20 h-1 bg-gradient-to-r from-primary-500 to-secondary-400 mx-auto rounded-full" />
           <p className="text-gray-400 text-lg max-w-2xl mx-auto mt-6">
