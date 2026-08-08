@@ -4,18 +4,50 @@ import { Briefcase, Calendar, ChevronRight, Award } from 'lucide-react'
 
 const workExperiences = [
   {
-    title: 'Web Developer Intern',
-    organization: 'Cupp Tech',
-    period: 'April 2026 – May 2026',
-    location: 'NameParty.net Platform',
+    title: 'AI Software Engineer',
+    organization: 'Northern Trust, Canada',
+    period: 'Jan 2026 – Present',
+    location: 'Canada',
     description: [
-      'Developed and customized responsive web pages using WordPress, HTML, and CSS for the NameParty.net platform.',
-      'Improved website usability through UI/UX enhancements, navigation redesign, responsive layouts, and frontend optimization.',
-      'Debugged CSS conflicts, theme customization issues, popup form functionality, and browser compatibility problems.',
-      'Collaborated in daily Agile-style meetings to review progress, troubleshoot issues, and implement feedback-driven improvements.',
+      'Designed and deployed AI-powered credit risk scoring microservices using Python, XGBoost, Scikit-learn, FastAPI, and REST APIs for real-time loan decisioning.',
+      'Engineered feature engineering and distributed inference pipelines processing 2,500+ financial transactions weekly, improving prediction accuracy and reducing false positives.',
+      'Developed LLM-powered document intelligence services using LangChain, Hugging Face Transformers, and RAG for compliance verification and fraud detection across 300+ reports per week.',
+      'Implemented Explainable AI capabilities using SHAP and LIME to improve model transparency, regulatory compliance, and auditability.',
+      'Built FAISS-based semantic search services with vector embeddings, reducing document retrieval latency by 60% and enabling sub-30-second contextual search.',
+      'Established end-to-end MLOps pipelines on AWS SageMaker with Docker, Kubernetes, MLflow, GitHub Actions, Prometheus, and Grafana for deployment, monitoring, and drift detection.',
     ],
     icon: Briefcase,
     color: 'from-secondary-500 to-secondary-400',
+  },
+  {
+    title: 'Software Engineer Intern',
+    organization: 'Coforge, Canada',
+    period: 'Aug 2025 – Nov 2025',
+    location: 'Canada',
+    description: [
+      'Developed AI-powered risk prediction services using Python, XGBoost, FastAPI, and REST APIs across 250K+ transaction records.',
+      'Implemented event-driven pipelines with Apache Kafka for high-throughput feature ingestion and low-latency model inference.',
+      'Built and optimized fraud detection models using Isolation Forest, XGBoost, and PyTorch across 3M+ simulated financial events.',
+      'Created LLM-powered knowledge retrieval applications using LangChain, vector embeddings, and semantic search with secure API endpoints.',
+      'Integrated AI models into backend microservices and improved testing, API performance, and deployment reliability in Agile workflows.',
+    ],
+    icon: Briefcase,
+    color: 'from-primary-500 to-primary-400',
+  },
+  {
+    title: 'Software Engineer Intern',
+    organization: 'HCL Tech, Canada',
+    period: 'Feb 2025 – May 2025',
+    location: 'Canada',
+    description: [
+      'Developed document intelligence pipelines using OpenCV, TensorFlow, Keras CNNs, and Scikit-learn to process 1,200+ financial documents daily.',
+      'Implemented RAG pipelines using LangChain, FAISS, and vector embeddings for low-latency retrieval of enterprise financial knowledge.',
+      'Built time-series forecasting models with LSTM and Prophet for liquidity forecasting and FX risk analysis, reducing simulation runtime from 6 hours to 40 minutes.',
+      'Optimized predictive analytics with Random Forest, Gradient Boosting, and LightGBM across 800+ macroeconomic simulations.',
+      'Supported MLOps workflows with MLflow, Docker, and GitHub Actions, reducing manual reporting effort by 75%.',
+    ],
+    icon: Briefcase,
+    color: 'from-accent-500 to-accent-400',
   },
 ]
 
@@ -106,7 +138,7 @@ const WorkExperience = () => {
           </h2>
           <div className="w-20 h-1 bg-gradient-to-r from-primary-500 to-secondary-400 mx-auto rounded-full" />
           <p className="text-gray-400 text-lg max-w-2xl mx-auto mt-6">
-            Hands-on industry experience building responsive websites and solving real frontend problems
+            Industry experience building production AI platforms, intelligent microservices, and cloud-native ML systems
           </p>
         </motion.div>
 
